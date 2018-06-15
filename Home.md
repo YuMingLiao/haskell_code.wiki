@@ -1,8 +1,29 @@
+Basics:
+* [Blow your mind](https://wiki.haskell.org/Blow_your_mind)
+
+More:
+* [Learn Haskell](https://github.com/bitemyapp/learnhaskell)
+* [WHAT I WISH I KNEW WHEN LEARNING HASKELL](http://dev.stephendiehl.com/hask/)
+* [Learning Haskell](https://wiki.haskell.org/Learning_Haskell)
+
+Intermediate Topics:
+* [Algebraic Data Types](http://learn.hfm.io/datatypes.html)
+* [More about Algebraic Data Types](http://learn.hfm.io/recursive_datatypes.html)
+* [Expressison Trees](http://learn.hfm.io/expressions.html)
+* [https://wiki.haskell.org/Typeclassopedia](https://wiki.haskell.org/Typeclassopedia)
+
 Tutorials:
 * [Write_Yourself_a_Scheme_in_48_Hours](https://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours)
 
+
 Advanced Topics:
+* [Introductions to advanced Haskell topics](http://www.haskellforall.com/2014/03/introductions-to-advanced-haskell-topics.html)
+* [Free Monad](http://www.haskellforall.com/2012/06/you-could-have-invented-free-monads.html)
 * [Equational Reasoning](http://www.haskellforall.com/2013/12/equational-reasoning.html)
 
 Resources:
 * [The Monad Reader](https://themonadreader.wordpress.com/) ([Old Issues](https://wiki.haskell.org/The_Monad.Reader/Previous_issues))
+
+
+Books:
+* [Haskell: the Craft of Functional Programming](http://www.haskellcraft.com/craft3e/Home.html)
