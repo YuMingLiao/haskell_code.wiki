@@ -17,6 +17,7 @@ Tutorials:
 
 
 Advanced Topics:
+* [Parser Combinators: Parsing for Haskell Beginners](https://two-wrongs.com/parser-combinators-parsing-for-haskell-beginners.html)
 * [Introductions to advanced Haskell topics](http://www.haskellforall.com/2014/03/introductions-to-advanced-haskell-topics.html)
 * [Free Monad](http://www.haskellforall.com/2012/06/you-could-have-invented-free-monads.html)
 * [Equational Reasoning](http://www.haskellforall.com/2013/12/equational-reasoning.html)
