@@ -11,6 +11,7 @@ Intermediate Topics:
 * [More about Algebraic Data Types](http://learn.hfm.io/recursive_datatypes.html)
 * [Expressison Trees](http://learn.hfm.io/expressions.html)
 * [https://wiki.haskell.org/Typeclassopedia](https://wiki.haskell.org/Typeclassopedia)
+* [Parsing a simple imperative language](https://markkarpov.com/megaparsec/parsing-simple-imperative-language.html)
 
 Tutorials:
 * [Write_Yourself_a_Scheme_in_48_Hours](https://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours)
