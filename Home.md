@@ -29,3 +29,7 @@ Resources:
 
 Books:
 * [Haskell: the Craft of Functional Programming](http://www.haskellcraft.com/craft3e/Home.html)
+
+
+Idris:
+[Coding for Types: The Universe Patern in Idris] (https://www.youtube.com/watch?v=AWeT_G04a0A)
