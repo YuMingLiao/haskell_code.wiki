@@ -35,3 +35,6 @@ Books:
 
 Idris:
 [Coding for Types: The Universe Patern in Idris] (https://www.youtube.com/watch?v=AWeT_G04a0A)
+
+Haven't Read Yet:
+* [FunWithTypeFamilies] (https://wiki.haskell.org/Simonpj/Talk:FunWithTypeFuns)
