@@ -38,4 +38,5 @@ Idris:
 [Coding for Types: The Universe Patern in Idris](https://www.youtube.com/watch?v=AWeT_G04a0A)
 
 Haven't Read Yet:
+* [TypeFamily] (https://wiki.haskell.org/GHC/Type_families)
 * [FunWithTypeFamilies](https://wiki.haskell.org/Simonpj/Talk:FunWithTypeFuns)
