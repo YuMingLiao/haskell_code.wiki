@@ -15,6 +15,7 @@ Intermediate Topics:
 
 Youtube:
 * [Haskell at Work](https://www.youtube.com/channel/UCUgxpaK7ySR-z6AXA5-uDuw)
+
 Tutorials:
 * [Write_Yourself_a_Scheme_in_48_Hours](https://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours)
 
