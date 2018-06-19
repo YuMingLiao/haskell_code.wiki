@@ -5,6 +5,7 @@ More:
 * [Learn Haskell](https://github.com/bitemyapp/learnhaskell)
 * [WHAT I WISH I KNEW WHEN LEARNING HASKELL](http://dev.stephendiehl.com/hask/)
 * [Learning Haskell](https://wiki.haskell.org/Learning_Haskell)
+* [Haskell Wiki] (https://en.wikibooks.org/wiki/Haskell)
 
 Intermediate Topics:
 * [Algebraic Data Types](http://learn.hfm.io/datatypes.html)
