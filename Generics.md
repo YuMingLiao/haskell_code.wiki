@@ -2,6 +2,6 @@ SYB:
 * [write your own generic functions/Monadic version](http://haskell.1045720.n5.nabble.com/Largest-types-in-SYB-td3094544.html)
 * [everywhere](https://en.wikibooks.org/wiki/Haskell/SYB)
 * [tutorial](https://github.com/paf31/haskell-slides/tree/master/syb)
-* [tutorial2](http://expressiveprogramming.com/presentations/syb_talk.html)\
+* [tutorial2](http://expressiveprogramming.com/presentations/syb_talk.html)
 
 Uniplate:
