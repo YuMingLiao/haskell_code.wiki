@@ -14,7 +14,7 @@ Intermediate Topics:
 * [Parsing a simple imperative language](https://markkarpov.com/megaparsec/parsing-simple-imperative-language.html)
 
 Youtube:
-* [Haskell at Work] (https://www.youtube.com/channel/UCUgxpaK7ySR-z6AXA5-uDuw)
+* [Haskell at Work](https://www.youtube.com/channel/UCUgxpaK7ySR-z6AXA5-uDuw)
 Tutorials:
 * [Write_Yourself_a_Scheme_in_48_Hours](https://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours)
 
@@ -34,7 +34,7 @@ Books:
 
 
 Idris:
-[Coding for Types: The Universe Patern in Idris] (https://www.youtube.com/watch?v=AWeT_G04a0A)
+[Coding for Types: The Universe Patern in Idris](https://www.youtube.com/watch?v=AWeT_G04a0A)
 
 Haven't Read Yet:
-* [FunWithTypeFamilies] (https://wiki.haskell.org/Simonpj/Talk:FunWithTypeFuns)
+* [FunWithTypeFamilies](https://wiki.haskell.org/Simonpj/Talk:FunWithTypeFuns)
