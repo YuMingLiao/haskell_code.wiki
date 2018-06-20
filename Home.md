@@ -14,6 +14,7 @@ Intermediate Topics:
 * [https://wiki.haskell.org/Typeclassopedia](https://wiki.haskell.org/Typeclassopedia)
 * [Parsing a simple imperative language](https://markkarpov.com/megaparsec/parsing-simple-imperative-language.html)
 * [Uniplate](https://wiki.haskell.org/Uniplate)
+* [Type Isomorphism](https://kseo.github.io/posts/2016-12-25-type-isomorphism.html)
 
 Youtube:
 * [Haskell at Work](https://www.youtube.com/channel/UCUgxpaK7ySR-z6AXA5-uDuw)
