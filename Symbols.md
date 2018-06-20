@@ -1,0 +1,1 @@
+[tilde ~](https://stackoverflow.com/questions/27667628/the-meaning-of-tilde-in-haskell-types-type-equality
