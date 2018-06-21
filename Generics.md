@@ -5,4 +5,4 @@ SYB:
 * [tutorial2](http://expressiveprogramming.com/presentations/syb_talk.html)
 
 Uniplate:
-[Boilerplate Removal with Uniplate](https://www.cs.york.ac.uk/fp/darcs/uniplate/uniplate.htm)
+[Boilerplate Removal with Uniplate](http://community.haskell.org/~ndm/darcs/uniplate/uniplate.htm)
