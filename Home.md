@@ -17,7 +17,7 @@ Intermediate Topics:
 * [Type Isomorphism](https://kseo.github.io/posts/2016-12-25-type-isomorphism.html)
 * [Zipper] (https://wiki.haskell.org/Zipper)
 * [Zipper Tree Examples](https://www.schoolofhaskell.com/user/davorak/code-snippets/zipper-tree-examples)
-* [Type-level Fix and generic folds] (http://mainisusuallyafunction.blogspot.com/2010/12/type-level-fix-and-generic-folds.html)
+* [Type-level Fix and generic folds](http://mainisusuallyafunction.blogspot.com/2010/12/type-level-fix-and-generic-folds.html)
 
 
 Youtube:
@@ -33,6 +33,7 @@ Advanced Topics:
 * [Free Monad](http://www.haskellforall.com/2012/06/you-could-have-invented-free-monads.html)
 * [Equational Reasoning](http://www.haskellforall.com/2013/12/equational-reasoning.html)
 * [Catamorphism](https://en.wikipedia.org/wiki/Catamorphism#Definition)
+
 Resources:
 * [The Monad Reader](https://themonadreader.wordpress.com/) ([Old Issues](https://wiki.haskell.org/The_Monad.Reader/Previous_issues))
 
