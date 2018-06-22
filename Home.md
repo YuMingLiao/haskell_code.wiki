@@ -44,7 +44,7 @@ Books:
 
 Idris:
 [Coding for Types: The Universe Patern in Idris](https://www.youtube.com/watch?v=AWeT_G04a0A)
-
+[Category Theory proofs in Idris](http://sitr.us/2014/05/05/category-theory-proofs-in-idris.html)
 Haven't Read Yet:
 * [TypeFamily] (https://wiki.haskell.org/GHC/Type_families)
 * [FunWithTypeFamilies](https://wiki.haskell.org/Simonpj/Talk:FunWithTypeFuns)
