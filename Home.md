@@ -28,7 +28,7 @@ Advanced Topics:
 * [Introductions to advanced Haskell topics](http://www.haskellforall.com/2014/03/introductions-to-advanced-haskell-topics.html)
 * [Free Monad](http://www.haskellforall.com/2012/06/you-could-have-invented-free-monads.html)
 * [Equational Reasoning](http://www.haskellforall.com/2013/12/equational-reasoning.html)
-
+* [Catamorphism](https://en.wikipedia.org/wiki/Catamorphism#Definition)
 Resources:
 * [The Monad Reader](https://themonadreader.wordpress.com/) ([Old Issues](https://wiki.haskell.org/The_Monad.Reader/Previous_issues))
 
