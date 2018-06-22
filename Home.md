@@ -15,9 +15,11 @@ Intermediate Topics:
 * [Parsing a simple imperative language](https://markkarpov.com/megaparsec/parsing-simple-imperative-language.html)
 * [Uniplate](https://wiki.haskell.org/Uniplate)
 * [Type Isomorphism](https://kseo.github.io/posts/2016-12-25-type-isomorphism.html)
-
 * [Zipper] (https://wiki.haskell.org/Zipper)
 * [Zipper Tree Examples](https://www.schoolofhaskell.com/user/davorak/code-snippets/zipper-tree-examples)
+* [Type-level Fix and generic folds] (http://mainisusuallyafunction.blogspot.com/2010/12/type-level-fix-and-generic-folds.html)
+
+
 Youtube:
 * [Haskell at Work](https://www.youtube.com/channel/UCUgxpaK7ySR-z6AXA5-uDuw)
 
