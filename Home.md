@@ -48,6 +48,6 @@ Idris:
 Haven't Read Yet:
 * [TypeFamily] (https://wiki.haskell.org/GHC/Type_families)
 * [FunWithTypeFamilies](https://wiki.haskell.org/Simonpj/Talk:FunWithTypeFuns)
-
+* [Idris for Haskellers](https://github.com/idris-lang/Idris-dev/wiki/Idris-for-Haskellers)
 Extensions:
 [Rank-N Types](https://wiki.haskell.org/Rank-N_types)
