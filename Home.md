@@ -19,6 +19,7 @@ Intermediate Topics:
 * [Zipper Tree Examples](https://www.schoolofhaskell.com/user/davorak/code-snippets/zipper-tree-examples)
 * [Type-level Fix and generic folds](http://mainisusuallyafunction.blogspot.com/2010/12/type-level-fix-and-generic-folds.html)
 * [Type variables instead of concrete types](https://wiki.haskell.org/Type_variables_instead_of_concrete_types)  -- like "data XBase a = ... a, data X = XBase (), data Y = XBase Something"
+* [DeriveGenerics](https://wiki.haskell.org/GHC.Generics)
 
 Youtube:
 * [Haskell at Work](https://www.youtube.com/channel/UCUgxpaK7ySR-z6AXA5-uDuw)
