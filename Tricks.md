@@ -1,1 +1,1 @@
-[Tagged: Type variable] (https://hackage.haskell.org/package/tagged-0.7.3/docs/Data-Tagged.html)
+[Tagged: tag a type parameter] (https://hackage.haskell.org/package/tagged-0.7.3/docs/Data-Tagged.html)
