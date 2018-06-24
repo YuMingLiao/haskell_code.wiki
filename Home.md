@@ -21,6 +21,7 @@ Intermediate Topics:
 * [Type variables instead of concrete types](https://wiki.haskell.org/Type_variables_instead_of_concrete_types)  -- like "data XBase a = ... a, data X = XBase (), data Y = XBase Something"
 * [DeriveGenerics](https://wiki.haskell.org/GHC.Generics)
 * [Phantom Type](https://stackoverflow.com/questions/28247543/motivation-behind-phantom-types)
+* [What's in a fold](https://duplode.github.io/posts/whats-in-a-fold.html)
 Youtube:
 * [Haskell at Work](https://www.youtube.com/channel/UCUgxpaK7ySR-z6AXA5-uDuw)
 
