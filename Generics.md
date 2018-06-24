@@ -7,3 +7,6 @@ SYB:
 
 Uniplate:
 [Boilerplate Removal with Uniplate](http://community.haskell.org/~ndm/darcs/uniplate/uniplate.htm)
+
+Template Haskell:
+[Macros In Haskell](https://pwparchive.wordpress.com/2011/10/18/macros-in-haskell/)
