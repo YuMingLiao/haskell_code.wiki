@@ -10,3 +10,4 @@ Uniplate:
 
 Template Haskell:
 [Macros In Haskell](https://pwparchive.wordpress.com/2011/10/18/macros-in-haskell/)
+[Function to output function name](https://stackoverflow.com/questions/15272231/function-to-output-function-name)
