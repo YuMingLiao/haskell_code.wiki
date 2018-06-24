@@ -1,6 +1,7 @@
 Basics:
 * [Blow your mind](https://wiki.haskell.org/Blow_your_mind)
-
+* [Control.Category, what does >>> and <<< mean?
+](https://stackoverflow.com/questions/31228515/control-category-what-does-and-mean)
 More:
 * [Learn Haskell](https://github.com/bitemyapp/learnhaskell)
 * [WHAT I WISH I KNEW WHEN LEARNING HASKELL](http://dev.stephendiehl.com/hask/)
