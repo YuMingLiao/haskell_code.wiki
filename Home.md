@@ -57,3 +57,6 @@ Haven't Read Yet:
 * [Idris for Haskellers](https://github.com/idris-lang/Idris-dev/wiki/Idris-for-Haskellers)
 Extensions:
 [Rank-N Types](https://wiki.haskell.org/Rank-N_types)
+
+To Be Read:
+* [GADT](https://www.youtube.com/watch?v=6snteFntvjM)
