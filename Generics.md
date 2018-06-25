@@ -14,3 +14,4 @@ Template Haskell:
 * [String Interpolation In Haskell](https://stackoverflow.com/questions/1264797/string-interpolation-in-haskell)
 * [Neat Interpolation](http://hackage.haskell.org/package/neat-interpolation-0.3.2.2/docs/NeatInterpolation.html)
 * [Parse source to template-haskell abstract syntax](http://hackage.haskell.org/package/haskell-src-meta)
+* [Manipulating Haskell source](http://hackage.haskell.org/package/haskell-src-exts)
