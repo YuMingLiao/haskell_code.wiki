@@ -60,3 +60,4 @@ Extensions:
 
 To Be Read:
 * [GADT](https://www.youtube.com/watch?v=6snteFntvjM)
+* [conjugation, inverse](https://news.ycombinator.com/item?id=3422654)
