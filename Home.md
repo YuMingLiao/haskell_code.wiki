@@ -41,7 +41,7 @@ Advanced Topics:
 * [Basic Type Level Programming in Haskell](http://www.parsonsmatt.org/2017/04/26/basic_type_level_programming_in_haskell.html)
 Resources:
 * [The Monad Reader](https://themonadreader.wordpress.com/) ([Old Issues](https://wiki.haskell.org/The_Monad.Reader/Previous_issues))
-
+* [Invertible](http://hackage.haskell.org/package/invertible-0.2.0.5/docs/Data-Invertible-Function.html)
 
 Books:
 * [Haskell: the Craft of Functional Programming](http://www.haskellcraft.com/craft3e/Home.html)
