@@ -9,6 +9,7 @@ Uniplate:
 [Boilerplate Removal with Uniplate](http://community.haskell.org/~ndm/darcs/uniplate/uniplate.htm)
 
 Template Haskell:
+* [FIRST STAB AT TEMPLATE HASKELL](http://www.hyperedsoftware.com/blog/entries/first-stab-th.html)
 * [Macros In Haskell](https://pwparchive.wordpress.com/2011/10/18/macros-in-haskell/)
 * [Function to output function name](https://stackoverflow.com/questions/15272231/function-to-output-function-name)
 * [String Interpolation In Haskell](https://stackoverflow.com/questions/1264797/string-interpolation-in-haskell)
