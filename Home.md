@@ -63,3 +63,6 @@ To Be Read:
 * [GADT](https://www.youtube.com/watch?v=6snteFntvjM)
 * [conjugation, inverse](https://news.ycombinator.com/item?id=3422654)
 * [lenses](https://stackoverflow.com/questions/5767129/lenses-fclabels-data-accessor-which-library-for-structure-access-and-mutatio)
+
+One-Liners:
+TypeFamilies allows users to write functions on types.
