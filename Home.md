@@ -66,3 +66,5 @@ To Be Read:
 * [Profunctor](https://www.schoolofhaskell.com/school/to-infinity-and-beyond/pick-of-the-week/profunctors)
 One-Liners:
 TypeFamilies allows users to write functions on types.
+
+[Djinn](Djinn, a theorem prover in Haskell, for Haskell.)
