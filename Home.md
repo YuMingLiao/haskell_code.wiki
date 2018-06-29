@@ -65,6 +65,7 @@ To Be Read:
 * [lenses](https://stackoverflow.com/questions/5767129/lenses-fclabels-data-accessor-which-library-for-structure-access-and-mutatio)
 * [Profunctor](https://www.schoolofhaskell.com/school/to-infinity-and-beyond/pick-of-the-week/profunctors)
 * [Data-Map-Justified](https://hackage.haskell.org/package/justified-containers-0.1.2.0/docs/Data-Map-Justified-Tutorial.html)
+* [dhall](https://github.com/dhall-lang/dhall-haskell)
 
 One-Liners:
 TypeFamilies allows users to write functions on types.
