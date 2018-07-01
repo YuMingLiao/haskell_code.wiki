@@ -1,3 +1,5 @@
+[Cooking Classes with Datatype Generic Programming](http://www.stephendiehl.com/posts/generics.html)
+
 SYB:
 * [Data,Typeable](https://chrisdone.com/posts/data-typeable)
 * [write your own generic functions/Monadic version](http://haskell.1045720.n5.nabble.com/Largest-types-in-SYB-td3094544.html)
