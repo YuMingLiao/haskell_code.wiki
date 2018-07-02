@@ -9,6 +9,8 @@ More:
 * [Learning Haskell](https://wiki.haskell.org/Learning_Haskell)
 * [Haskell Wiki] (https://en.wikibooks.org/wiki/Haskell)
 
+* [Tutorials](https://wiki.haskell.org/Tutorials)
+
 Intermediate Topics:
 * [Algebraic Data Types](http://learn.hfm.io/datatypes.html)
 * [More about Algebraic Data Types](http://learn.hfm.io/recursive_datatypes.html)
