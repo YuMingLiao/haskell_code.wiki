@@ -1,0 +1,1 @@
+[Existential Type](https://wiki.haskell.org/Existential_type)
