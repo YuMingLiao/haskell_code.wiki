@@ -74,4 +74,6 @@ To Be Read:
 One-Liners:
 TypeFamilies allows users to write functions on types.
 
-[Djinn](Djinn, a theorem prover in Haskell, for Haskell.)
+* [Djinn](Djinn, a theorem prover in Haskell, for Haskell.)
+
+* [Combinatorics](https://wiki.haskell.org/Combinatorics)
