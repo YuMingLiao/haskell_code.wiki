@@ -1,0 +1,14 @@
+* [Haskell Programming: Attractive Types](http://okmij.org/ftp/Haskell/types.html)
+* [Basic Type Level Programming in Haskell](http://www.parsonsmatt.org/2017/04/26/basic_type_level_programming_in_haskell.html)
+* [A Diagram for types, promoted types & singletons](https://imgur.com/a/F4r4T)
+* [Type-level functions using closed type families](https://kseo.github.io/posts/2017-01-16-type-level-functions-using-closed-type-families.html)
+* [type-level-programming.md](https://github.com/lotz84/haskell/blob/master/docs/type-level-programming.md)
+* [type-level: Type-level programming library](http://hackage.haskell.org/package/type-level)
+* [functional dependencies](https://byorgey.wordpress.com/2010/06/29/typed-type-level-programming-in-haskell-part-i-functional-dependencies/)
+* [dependent-types-in-haskell](https://www.schoolofhaskell.com/user/konn/prove-your-haskell-for-great-safety/dependent-types-in-haskell)
+* [Type-level functions using closed type families](Type-level functions using closed type families)
+Papers:
+[DEPENDENT TYPES IN HASKELL: THEORY AND PRACTICE](https://kseo.github.io/posts/2017-01-16-type-level-functions-using-closed-type-families.html)
+
+---
+[Conduit](https://wiki.haskell.org/Conduit)
