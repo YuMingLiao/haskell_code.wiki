@@ -6,7 +6,7 @@
 * [type-level: Type-level programming library](http://hackage.haskell.org/package/type-level)
 * [functional dependencies](https://byorgey.wordpress.com/2010/06/29/typed-type-level-programming-in-haskell-part-i-functional-dependencies/)
 * [dependent-types-in-haskell](https://www.schoolofhaskell.com/user/konn/prove-your-haskell-for-great-safety/dependent-types-in-haskell)
-* [Type-level functions using closed type families](Type-level functions using closed type families)
+* [Type-level functions using closed type families](https://kseo.github.io/posts/2017-01-16-type-level-functions-using-closed-type-families.html)
 
 Papers:
 * [DEPENDENT TYPES IN HASKELL: THEORY AND PRACTICE](https://kseo.github.io/posts/2017-01-16-type-level-functions-using-closed-type-families.html)
