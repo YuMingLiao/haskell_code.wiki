@@ -3,6 +3,8 @@ Basics:
 * [Control.Category, what does >>> and <<< mean?](https://stackoverflow.com/questions/31228515/control-category-what-does-and-mean)
 * [Data modeling](https://101wiki.softlang.org/Concept:Data_modeling_in_Haskell)
 * [Record](http://nikita-volkov.github.io/record/)
+( [The Haskell Brain](https://mmhaskell.com/haskell-brain/)
+
 More:
 * [Learn Haskell](https://github.com/bitemyapp/learnhaskell)
 * [WHAT I WISH I KNEW WHEN LEARNING HASKELL](http://dev.stephendiehl.com/hask/)
