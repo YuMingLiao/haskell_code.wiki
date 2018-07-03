@@ -1,3 +1,6 @@
+"The type level features we have seen allow us to express the pre- and post-conditions of functions.
+By expressing these constraints in the type system, the compiler statically verifies that the produced code operates as required, without the need for run-time checks"
+
 * [Programming in the Haskell Type System](https://intoverflow.wordpress.com/2007/09/14/programming-in-the-haskell-type-system/)
 * [Type-Level Instant Insanity](https://wiki.haskell.org/wikiupload/d/dd/TMR-Issue8.pdf)
 * [Haskell Programming: Attractive Types](http://okmij.org/ftp/Haskell/types.html)
