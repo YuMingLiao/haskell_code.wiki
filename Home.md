@@ -1,6 +1,5 @@
 Basics:
 * [Blow your mind](https://wiki.haskell.org/Blow_your_mind)
-* [Control.Category, what does >>> and <<< mean?](https://stackoverflow.com/questions/31228515/control-category-what-does-and-mean)
 * [Data modeling](https://101wiki.softlang.org/Concept:Data_modeling_in_Haskell)
 * [Record](http://nikita-volkov.github.io/record/)
 
