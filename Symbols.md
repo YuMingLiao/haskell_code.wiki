@@ -1,1 +1,2 @@
-[tilde ~](https://stackoverflow.com/questions/27667628/the-meaning-of-tilde-in-haskell-types-type-equality
+* [tilde ~](https://stackoverflow.com/questions/27667628/the-meaning-of-tilde-in-haskell-types-type-equality)
+* [Control.Category, what does >>> and <<< mean?](https://stackoverflow.com/questions/31228515/control-category-what-does-and-mean)
