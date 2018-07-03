@@ -1,3 +1,4 @@
+* [Programming in the Haskell Type System](https://intoverflow.wordpress.com/2007/09/14/programming-in-the-haskell-type-system/)
 * [Haskell Programming: Attractive Types](http://okmij.org/ftp/Haskell/types.html)
 * [Basic Type Level Programming in Haskell](http://www.parsonsmatt.org/2017/04/26/basic_type_level_programming_in_haskell.html)
 * [A Diagram for types, promoted types & singletons](https://imgur.com/a/F4r4T)
