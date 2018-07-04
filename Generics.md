@@ -1,4 +1,6 @@
-[Cooking Classes with Datatype Generic Programming](http://www.stephendiehl.com/posts/generics.html)
+* [generics-eot](https://generics-eot.readthedocs.io/en/stable/tutorial.html)
+* [auto-generate-command-line-interface](http://www.haskellforall.com/2016/02/auto-generate-command-line-interface.html)
+* [Cooking Classes with Datatype Generic Programming](http://www.stephendiehl.com/posts/generics.html)
 
 SYB:
 * [Data,Typeable](https://chrisdone.com/posts/data-typeable)
