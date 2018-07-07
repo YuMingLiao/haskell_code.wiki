@@ -5,6 +5,9 @@
 
 > Proxy is a type that holds no data, but has a phantom parameter of arbitrary type (or even kind). Its use is to provide type information, even though there is no value available of that type (or it may be too costly to create one).
 
+> TypeFamilies allows users to write functions on types.
+
 ---
+
 
 [The Evolution of a Haskell Programmer](http://www.willamette.edu/~fruehr/haskell/evolution.html)
