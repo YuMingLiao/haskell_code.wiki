@@ -1,0 +1,8 @@
+* [tilde ~](https://stackoverflow.com/questions/27667628/the-meaning-of-tilde-in-haskell-types-type-equality)
+* [Control.Category, what does >>> and <<< mean?](https://stackoverflow.com/questions/31228515/control-category-what-does-and-mean)
+* [monad and comonad](http://mfuku-test.blogspot.com/2011/05/monad-and-comonad.html)
+> Proxy is a type that holds no data, but has a phantom parameter of arbitrary type (or even kind). Its use is to provide type information, even though there is no value available of that type (or it may be too costly to create one).
+
+---
+
+[The Evolution of a Haskell Programmer](http://www.willamette.edu/~fruehr/haskell/evolution.html)
