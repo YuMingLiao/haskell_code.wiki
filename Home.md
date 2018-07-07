@@ -45,6 +45,7 @@ Advanced Topics:
 
 * [F-algebra](https://bartoszmilewski.com/2013/06/10/understanding-f-algebras/)
 * [Catamorphism](https://en.wikipedia.org/wiki/Catamorphism#Definition)
+* [Catamorphisms](https://wiki.haskell.org/Catamorphisms)
 
 * [Basic Type Level Programming in Haskell](http://www.parsonsmatt.org/2017/04/26/basic_type_level_programming_in_haskell.html)
 * [Invertible](http://hackage.haskell.org/package/invertible-0.2.0.5/docs/Data-Invertible-Function.html)
