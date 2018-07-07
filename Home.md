@@ -41,7 +41,10 @@ Advanced Topics:
 * [Introductions to advanced Haskell topics](http://www.haskellforall.com/2014/03/introductions-to-advanced-haskell-topics.html)
 * [Free Monad](http://www.haskellforall.com/2012/06/you-could-have-invented-free-monads.html)
 * [Equational Reasoning](http://www.haskellforall.com/2013/12/equational-reasoning.html)
+
+* [F-algebra](https://bartoszmilewski.com/2013/06/10/understanding-f-algebras/)
 * [Catamorphism](https://en.wikipedia.org/wiki/Catamorphism#Definition)
+
 * [Basic Type Level Programming in Haskell](http://www.parsonsmatt.org/2017/04/26/basic_type_level_programming_in_haskell.html)
 * [Invertible](http://hackage.haskell.org/package/invertible-0.2.0.5/docs/Data-Invertible-Function.html)
 * [Invertible](https://news.ycombinator.com/item?id=3422654)
