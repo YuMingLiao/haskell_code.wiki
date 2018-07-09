@@ -1,6 +1,7 @@
 Basics:
 * [Blow your mind](https://wiki.haskell.org/Blow_your_mind)
 * [Data modeling](https://101wiki.softlang.org/Concept:Data_modeling_in_Haskell)
+* [domain-modeling-in-haskell-combinators](http://debasishg.blogspot.com/2010/10/domain-modeling-in-haskell-combinators.html) (unread)
 * [Record](http://nikita-volkov.github.io/record/)
 
 * [Type Classes and Constraints](https://gist.github.com/Icelandjack/5afdaa32f41adf3204ef9025d9da2a70)
