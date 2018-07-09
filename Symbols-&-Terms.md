@@ -11,7 +11,7 @@
 
 > An endofunctor is a functor from one category back to the same category. 
 
-
+> A bijection is injective and surjective.
 ---
 
 
