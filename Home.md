@@ -76,7 +76,7 @@ To Be Read:
 * [Data-Map-Justified](https://hackage.haskell.org/package/justified-containers-0.1.2.0/docs/Data-Map-Justified-Tutorial.html)
 * [dhall](https://github.com/dhall-lang/dhall-haskell)
 ( [ListLike](http://hackage.haskell.org/package/ListLike-4.6/docs/Data-ListLike.html#t:ListLike)
-
+* [Typing Haskell in Haskell](https://gist.github.com/chrisdone/0075a16b32bfd4f62b7b)
 One-Liners:
 TypeFamilies allows users to write functions on types.
 
