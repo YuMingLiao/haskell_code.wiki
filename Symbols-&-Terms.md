@@ -12,6 +12,10 @@
 > An endofunctor is a functor from one category back to the same category. 
 
 > A [bijection](https://math.stackexchange.com/questions/178796/what-is-the-practical-benefit-of-a-function-being-injective-surjective) is injective and surjective.
+
+> A semigroup is a set of elements together with an associative binary operation on those elements.
+
+> A monoid is a semigroup that contains an identity element.
 ---
 
 
