@@ -7,6 +7,11 @@
 
 > TypeFamilies allows users to write functions on types.
 
+> A functor is a structure-preserving transformation between categories. 
+
+> An endofunctor is a functor from one category back to the same category. 
+
+
 ---
 
 
