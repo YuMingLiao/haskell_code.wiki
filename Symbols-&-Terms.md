@@ -16,6 +16,8 @@
 > A semigroup is a set of elements together with an associative binary operation on those elements.
 
 > A monoid is a semigroup that contains an identity element.
+
+> A semigroupoid is a Category without id.
 ---
 > A bifunctor in the mathematical sense is a functor of two arguments; three arguments would make trifunctors...
 
