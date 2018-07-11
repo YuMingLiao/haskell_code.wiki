@@ -14,6 +14,7 @@ More:
 
 * [Tutorials](https://wiki.haskell.org/Tutorials)
 
+*[Typerep-map](https://kowainik.github.io/posts/2018-07-11-typerep-map-step-by-step.html) (unread)
 Intermediate Topics:
 * [Algebraic Data Types](http://learn.hfm.io/datatypes.html)
 * [More about Algebraic Data Types](http://learn.hfm.io/recursive_datatypes.html)
