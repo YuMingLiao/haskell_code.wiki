@@ -17,6 +17,6 @@
 
 > A monoid is a semigroup that contains an identity element.
 ---
-
+> A bifunctor in the mathematical sense is a functor of two arguments; three arguments would make trifunctors...
 
 [The Evolution of a Haskell Programmer](http://www.willamette.edu/~fruehr/haskell/evolution.html)
