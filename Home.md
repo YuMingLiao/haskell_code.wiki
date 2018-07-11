@@ -30,9 +30,12 @@ Intermediate Topics:
 * [Phantom Type](https://stackoverflow.com/questions/28247543/motivation-behind-phantom-types)
 * [What's in a fold](https://duplode.github.io/posts/whats-in-a-fold.html)
 * [Fix](http://hackage.haskell.org/package/data-fix-0.2.0/docs/Data-Fix.html)
-
+* [COVARIANCE AND CONTRAVARIANCE](https://www.fpcomplete.com/blog/2016/11/covariance-contravariance)
+* [Common instances of Bifunctor] (http://www.riptutorial.com/haskell/example/25913/common-instances-of-bifunctor)
+* [I love profunctors. They're so easy.](https://www.schoolofhaskell.com/school/to-infinity-and-beyond/pick-of-the-
 Youtube:
 * [Haskell at Work](https://www.youtube.com/channel/UCUgxpaK7ySR-z6AXA5-uDuw)
+week/profunctors#covariant-functors)
 
 Tutorials:
 * [Write_Yourself_a_Scheme_in_48_Hours](https://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours)
