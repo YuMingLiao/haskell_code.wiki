@@ -63,6 +63,7 @@ Advanced Topics:
 * [Invertible](https://news.ycombinator.com/item?id=3422654)
 
 * [Free Monad](https://hackage.haskell.org/package/free)
+* [Higher Kinded Data](http://reasonablypolymorphic.com/blog/higher-kinded-data/)
 
 Resources:
 * [The Monad Reader](https://themonadreader.wordpress.com/) ([Old Issues](https://wiki.haskell.org/The_Monad.Reader/Previous_issues))
