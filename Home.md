@@ -86,9 +86,7 @@ To Be Read:
 * [dhall](https://github.com/dhall-lang/dhall-haskell)
 ( [ListLike](http://hackage.haskell.org/package/ListLike-4.6/docs/Data-ListLike.html#t:ListLike)
 * [Typing Haskell in Haskell](https://gist.github.com/chrisdone/0075a16b32bfd4f62b7b)
-One-Liners:
-TypeFamilies allows users to write functions on types.
-
+* [Continuation Passing Style](http://deathbytape.com/articles/2015/05/24/part-1-continuation-passing-style.html)
 * [Djinn](Djinn, a theorem prover in Haskell, for Haskell.)
 
 * [Combinatorics](https://wiki.haskell.org/Combinatorics)
