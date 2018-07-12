@@ -41,6 +41,9 @@ Youtube:
 week/profunctors#covariant-functors)
 * [Dependent Types In Haskell](https://thestrangeloop.com/2017/dependent-types-in-haskell.html)
 
+Books:
+* [The Book of Types: Type-Level Programming in Haskell](http://reasonablypolymorphic.com/types.pdf)
+
 Tutorials:
 * [Write_Yourself_a_Scheme_in_48_Hours](https://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours)
 
