@@ -39,6 +39,7 @@ Intermediate Topics:
 Youtube:
 * [Haskell at Work](https://www.youtube.com/channel/UCUgxpaK7ySR-z6AXA5-uDuw)
 week/profunctors#covariant-functors)
+* [Dependent Types In Haskell](https://thestrangeloop.com/2017/dependent-types-in-haskell.html)
 
 Tutorials:
 * [Write_Yourself_a_Scheme_in_48_Hours](https://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours)
