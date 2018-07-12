@@ -22,3 +22,6 @@
 > A bifunctor in the mathematical sense is a functor of two arguments; three arguments would make trifunctors...
 
 [The Evolution of a Haskell Programmer](http://www.willamette.edu/~fruehr/haskell/evolution.html)
+
+Useful Functions:
+[sortOn] (http://hackage.haskell.org/package/base-4.11.1.0/docs/Data-List.html#v:sortOn)
