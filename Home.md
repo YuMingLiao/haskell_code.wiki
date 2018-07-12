@@ -64,7 +64,7 @@ Advanced Topics:
 
 * [Free Monad](https://hackage.haskell.org/package/free)
 * [Higher Kinded Data](http://reasonablypolymorphic.com/blog/higher-kinded-data/)
-
+* [Exixtentialization](http://reasonablypolymorphic.com/existentialization/#/title)
 Resources:
 * [The Monad Reader](https://themonadreader.wordpress.com/) ([Old Issues](https://wiki.haskell.org/The_Monad.Reader/Previous_issues))
 
