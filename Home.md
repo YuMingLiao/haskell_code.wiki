@@ -93,5 +93,5 @@ To Be Read:
 * [Typing Haskell in Haskell](https://gist.github.com/chrisdone/0075a16b32bfd4f62b7b)
 * [Continuation Passing Style](http://deathbytape.com/articles/2015/05/24/part-1-continuation-passing-style.html)
 * [Djinn](Djinn, a theorem prover in Haskell, for Haskell.)
-
+* [Counterexamples of Type Classes](https://blog.functorial.com/posts/2015-12-06-Counterexamples.html)
 * [Combinatorics](https://wiki.haskell.org/Combinatorics)
