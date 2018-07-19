@@ -95,3 +95,5 @@ To Be Read:
 * [Djinn](Djinn, a theorem prover in Haskell, for Haskell.)
 * [Counterexamples of Type Classes](https://blog.functorial.com/posts/2015-12-06-Counterexamples.html)
 * [Combinatorics](https://wiki.haskell.org/Combinatorics)
+* [Liquid Haskell](https://ucsd-progsys.github.io/liquidhaskell-tutorial/)
+* [Refined Type](http://nikita-volkov.github.io/refined/)
