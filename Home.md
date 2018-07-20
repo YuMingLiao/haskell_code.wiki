@@ -8,6 +8,8 @@ Basics:
 * [Why Sum Types Matter in Haskell](https://medium.com/@willkurt/why-sum-types-matter-in-haskell-ba2c1ab4e372)
 * [Monoid](https://sovmedcare.github.io/2018/03/28/haskell-monoid/)
 * [Category Theory for Dummies](http://homepages.inf.ed.ac.uk/jcheney/presentations/ct4d1.pdf?)
+* [Generic Lens: Generically derive lenses and prisms for data types.](https://hackage.haskell.org/package/generic-lens-0.3.0.1)
+
 More:
 * [Learn Haskell](https://github.com/bitemyapp/learnhaskell)
 * [WHAT I WISH I KNEW WHEN LEARNING HASKELL](http://dev.stephendiehl.com/hask/)
