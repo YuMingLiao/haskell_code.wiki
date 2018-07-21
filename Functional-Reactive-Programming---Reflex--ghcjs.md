@@ -7,4 +7,6 @@
 * [nix-stack-ghcjs-demo](https://github.com/anderspapitto/nix-stack-ghcjs-demo)
 * [Google Map](https://cloud.google.com/maps-platform/)
 
+
+* [any_ghcjs_tutorials_out_there](https://www.reddit.com/r/haskell/comments/497n59/any_ghcjs_tutorials_out_there/
 ghcjs-dom is just a thin wrapper over FFI definitions.
