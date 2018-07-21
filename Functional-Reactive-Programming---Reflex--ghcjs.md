@@ -6,3 +6,5 @@
 * [ghcjs google map](https://github.com/manyoo/ghcjs-google-map/blob/master/src/Google/Maps/Map.hs)
 * [nix-stack-ghcjs-demo](https://github.com/anderspapitto/nix-stack-ghcjs-demo)
 * [Google Map](https://cloud.google.com/maps-platform/)
+
+ghcjs-dom is just a thin wrapper over FFI definitions.
