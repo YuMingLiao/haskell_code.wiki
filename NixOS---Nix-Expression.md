@@ -1,0 +1,1 @@
+[Learn Nix in Y minutes](https://learnxinyminutes.com/docs/nix/)
