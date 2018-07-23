@@ -99,3 +99,4 @@ To Be Read:
 * [Combinatorics](https://wiki.haskell.org/Combinatorics)
 * [Liquid Haskell](https://ucsd-progsys.github.io/liquidhaskell-tutorial/)
 * [Refined Type](http://nikita-volkov.github.io/refined/)
+* [Dialogue](https://github.com/bitemyapp/learnhaskell/blob/master/dialogues.md)
