@@ -101,3 +101,4 @@ To Be Read:
 * [Refined Type](http://nikita-volkov.github.io/refined/)
 * [Dialogue](https://github.com/bitemyapp/learnhaskell/blob/master/dialogues.md)\
 * [Specific Topics](https://github.com/bitemyapp/learnhaskell/blob/master/specific_topics.md)
+* [Glasgow Haskell Compiler User's Guide](https://downloads.haskell.org/~ghc/latest/docs/html/users_guide/)
