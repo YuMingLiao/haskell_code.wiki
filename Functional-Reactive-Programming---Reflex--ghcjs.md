@@ -6,7 +6,7 @@
 * [ghcjs google map](https://github.com/manyoo/ghcjs-google-map/blob/master/src/Google/Maps/Map.hs)
 * [nix-stack-ghcjs-demo](https://github.com/anderspapitto/nix-stack-ghcjs-demo)
 * [Google Map](https://cloud.google.com/maps-platform/)
-
+* [Project Development](https://github.com/reflex-frp/reflex-platform/blob/develop/docs/project-development.md)
 
 * [any_ghcjs_tutorials_out_there](https://www.reddit.com/r/haskell/comments/497n59/any_ghcjs_tutorials_out_there/)
 
