@@ -12,3 +12,6 @@
 
 *[Reflex](http://haskell.vacationlabs.com/en/latest/docs/reflex/getting-started.html)
 ghcjs-dom is just a thin wrapper over FFI definitions.
+
+Servant
+[take_over_an_api_with_servant](http://www.parsonsmatt.org/2016/06/24/take_over_an_api_with_servant.html)
