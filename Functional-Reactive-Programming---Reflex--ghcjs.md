@@ -14,4 +14,8 @@
 ghcjs-dom is just a thin wrapper over FFI definitions.
 
 Servant
+[serve-it-up-with-servant](https://mmhaskell.com/blog/2017/10/9/serve-it-up-with-servant)
 [take_over_an_api_with_servant](http://www.parsonsmatt.org/2016/06/24/take_over_an_api_with_servant.html)
+[hsnippet](https://github.com/mightybyte/hsnippet)
+[servant-reflex](https://github.com/imalsogreg/servant-reflex)
+[reflex-servant-scaffold](https://github.com/srhb/reflex-servant-scaffold)
