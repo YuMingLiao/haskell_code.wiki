@@ -19,3 +19,5 @@ Servant
 * [hsnippet](https://github.com/mightybyte/hsnippet)
 * [servant-reflex](https://github.com/imalsogreg/servant-reflex)
 * [reflex-servant-scaffold](https://github.com/srhb/reflex-servant-scaffold)
+
+* [reflex-project-skeleton](https://github.com/ElvishJerricco/reflex-project-skeleton)
