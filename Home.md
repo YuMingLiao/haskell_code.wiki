@@ -102,3 +102,4 @@ To Be Read:
 * [Dialogue](https://github.com/bitemyapp/learnhaskell/blob/master/dialogues.md)\
 * [Specific Topics](https://github.com/bitemyapp/learnhaskell/blob/master/specific_topics.md)
 * [Glasgow Haskell Compiler User's Guide](https://downloads.haskell.org/~ghc/latest/docs/html/users_guide/)
+* [Managed](https://github.com/Gabriel439/Haskell-Managed-Library)
