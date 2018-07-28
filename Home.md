@@ -103,3 +103,4 @@ To Be Read:
 * [Specific Topics](https://github.com/bitemyapp/learnhaskell/blob/master/specific_topics.md)
 * [Glasgow Haskell Compiler User's Guide](https://downloads.haskell.org/~ghc/latest/docs/html/users_guide/)
 * [Managed](https://github.com/Gabriel439/Haskell-Managed-Library)
+* [Servant Intro](https://arow.info/blog/posts/2015-07-10-servant-intro.html)
