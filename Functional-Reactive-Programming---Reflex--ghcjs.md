@@ -21,3 +21,5 @@ Servant
 * [reflex-servant-scaffold](https://github.com/srhb/reflex-servant-scaffold)
 
 * [reflex-project-skeleton](https://github.com/ElvishJerricco/reflex-project-skeleton)
+
+* [Reflex-Dom: Slides](https://obsidian.systems/reflex-nyhug/#/step-1)
