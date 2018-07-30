@@ -1,7 +1,9 @@
 * [generics-eot](https://generics-eot.readthedocs.io/en/stable/tutorial.html)
 * [auto-generate-command-line-interface](http://www.haskellforall.com/2016/02/auto-generate-command-line-interface.html)
-* [Cooking Classes with Datatype Generic Programming](http://www.stephendiehl.com/posts/generics.html)
 
+Example:
+* [Cooking Classes with Datatype Generic Programming](http://www.stephendiehl.com/posts/generics.html)
+* [Fun with Records in Haskell by making "RowLists"](https://qiita.com/kimagure/items/6a9764966edd6cef497d)
 SYB:
 * [Data,Typeable](https://chrisdone.com/posts/data-typeable)
 * [write your own generic functions/Monadic version](http://haskell.1045720.n5.nabble.com/Largest-types-in-SYB-td3094544.html)
