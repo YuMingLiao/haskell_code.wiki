@@ -105,3 +105,4 @@ To Be Read:
 * [Managed](https://github.com/Gabriel439/Haskell-Managed-Library)
 * [Servant Intro](https://arow.info/blog/posts/2015-07-10-servant-intro.html)
 *[eve](https://github.com/ChrisPenner/eve#readme)
+* [Data Diverse](https://github.com/louispan/data-diverse)
