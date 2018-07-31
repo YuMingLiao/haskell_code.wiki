@@ -1,0 +1,1 @@
+[Dynamic Types In Haskell](https://callumscode.com/blog/2017/sep/dynamic-types-in-haskell)
