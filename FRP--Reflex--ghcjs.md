@@ -1,5 +1,8 @@
 * [A Beginner-friendly Step by Step Tutorial for Reflex-Dom](https://github.com/hansroland/reflex-dom-inbits/blob/master/tutorial.md)
 * [Reflex FRP documentation](http://docs.reflex-frp.org/en/latest/)
+
+* [Reflex Documentation](https://media.readthedocs.org/pdf/reflex-frp/latest/reflex-frp.pdf)
+
 * [Functional Reactive Programming with `reflex`](https://blog.qfpl.io/projects/reflex/)
 * [Reflex FRP](https://github.com/reflex-frp/reflex-platform)
 * [ghcjs cheatsheet](http://pasberth.github.io/cheatsheet/ghcjs-cheatsheet.html)
