@@ -2,6 +2,7 @@
 * [Reflex FRP documentation](http://docs.reflex-frp.org/en/latest/)
 
 * [Reflex Documentation](https://media.readthedocs.org/pdf/reflex-frp/latest/reflex-frp.pdf)
+* [Quick-Ref](https://github.com/reflex-frp/reflex/blob/develop/Quickref.md#functions-producing-event)
 
 * [Functional Reactive Programming with `reflex`](https://blog.qfpl.io/projects/reflex/)
 * [Reflex FRP](https://github.com/reflex-frp/reflex-platform)
