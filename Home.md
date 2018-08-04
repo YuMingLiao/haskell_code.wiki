@@ -1,4 +1,5 @@
 Basics:
+* [understanding_basic_haskell_error_messages](http://ics.p.lodz.pl/~stolarek/_media/pl:research:stolarek_understanding_basic_haskell_error_messages.pdf)
 * [Blow your mind](https://wiki.haskell.org/Blow_your_mind)
 * [Data modeling](https://101wiki.softlang.org/Concept:Data_modeling_in_Haskell)
 * [domain-modeling-in-haskell-combinators](http://debasishg.blogspot.com/2010/10/domain-modeling-in-haskell-combinators.html) (unread)
