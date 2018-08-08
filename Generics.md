@@ -1,3 +1,4 @@
+* [syb](https://github.com/paf31/haskell-slides/tree/master/syb)
 * [Scrap your type classes](http://www.haskellforall.com/2012/05/scrap-your-type-classes.html)
 
 * [generics-eot](https://generics-eot.readthedocs.io/en/stable/tutorial.html)
