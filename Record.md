@@ -2,4 +2,5 @@
 * [list-the-names-and-types-of-fields-in-a-record](https://stackoverflow.com/questions/27815489/is-it-possible-to-list-the-names-and-types-of-fields-in-a-record-data-type-that)
 * [Lenses by name](https://github.com/kcsongor/generic-lens#by-name)
 * [getting-multiple-results-from-map-with-lens](https://stackoverflow.com/questions/17144334/getting-multiple-results-from-map-with-lens)
-*[Playing With Records](https://cdsmith.wordpress.com/2009/10/03/playing-with-records/)
+* [Playing With Records](https://cdsmith.wordpress.com/2009/10/03/playing-with-records/)
+* [Fun with Records](https://qiita.com/kimagure/items/6a9764966edd6cef497d)
