@@ -108,3 +108,6 @@ To Be Read:
 * [eve](https://github.com/ChrisPenner/eve#readme)
 * [Data Diverse](https://github.com/louispan/data-diverse)
 * [Haskell/Category_theory](https://en.wikibooks.org/wiki/Haskell/Category_theory)
+
+Packages that look fun
+[first-class-patterns](http://hackage.haskell.org/package/first-class-patterns)
