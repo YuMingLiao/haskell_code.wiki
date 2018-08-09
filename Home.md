@@ -110,4 +110,7 @@ To Be Read:
 * [Haskell/Category_theory](https://en.wikibooks.org/wiki/Haskell/Category_theory)
 
 Packages that look fun
-[first-class-patterns](http://hackage.haskell.org/package/first-class-patterns)
+* [first-class-patterns](http://hackage.haskell.org/package/first-class-patterns)
+
+Tricks
+* [extending-a-datatype-in-haskell](https://stackoverflow.com/questions/6889715/extending-a-datatype-in-haskell)
