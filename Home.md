@@ -120,3 +120,11 @@ Packages that look fun
 
 Tricks
 * [extending-a-datatype-in-haskell](https://stackoverflow.com/questions/6889715/extending-a-datatype-in-haskell)
+
+Type Classes
+Type Families
+Polymorphic Recursion
+Rank-n types
+Existential types
+Functional dependencies
+GADTs/Phantom Types
