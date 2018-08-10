@@ -15,7 +15,10 @@ Basics:
 * [Category Theory for Dummies](http://homepages.inf.ed.ac.uk/jcheney/presentations/ct4d1.pdf?)
 
 * [Generic Lens: Generically derive lenses and prisms for data types.](https://hackage.haskell.org/package/generic-lens-0.3.0.1)
-
+Monad:
+* [making-sense-of-multiple-monads](https://mmhaskell.com/blog/2017/3/6/making-sense-of-multiple-monads)
+* [Life after monads](https://www.schoolofhaskell.com/user/robinp/life-after-monads#simple-plumbing)
+* [Composing Monads](https://ro-che.info/articles/2012-01-02-composing-monads)
 More Tutorials:
 * [Learn Haskell](https://github.com/bitemyapp/learnhaskell)
 * [WHAT I WISH I KNEW WHEN LEARNING HASKELL](http://dev.stephendiehl.com/hask/)
