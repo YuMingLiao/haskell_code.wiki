@@ -33,7 +33,7 @@ Intermediate Topics:
 * [Type-level Fix and generic folds](http://mainisusuallyafunction.blogspot.com/2010/12/type-level-fix-and-generic-folds.html)
 * [Type variables instead of concrete types](https://wiki.haskell.org/Type_variables_instead_of_concrete_types)  -- like "data XBase a = ... a, data X = XBase (), data Y = XBase Something"
 * [DeriveGenerics](https://wiki.haskell.org/GHC.Generics)
-* [Phantom Type](https://stackoverflow.com/questions/28247543/motivation-behind-phantom-types)
+
 * [What's in a fold](https://duplode.github.io/posts/whats-in-a-fold.html)
 * [Fix](http://hackage.haskell.org/package/data-fix-0.2.0/docs/Data-Fix.html)
 * [COVARIANCE AND CONTRAVARIANCE](https://www.fpcomplete.com/blog/2016/11/covariance-contravariance)
@@ -85,9 +85,14 @@ Haven't Read Yet:
 Extensions:
 [Rank-N Types](https://wiki.haskell.org/Rank-N_types)
 
-To Be Read:
+GADT:
+Phantom types is another name of GADT.
 * [GADT](https://www.youtube.com/watch?v=6snteFntvjM)
 * [GADT for Dummies](https://wiki.haskell.org/GADTs_for_dummies)
+* [Phantom Type](https://stackoverflow.com/questions/28247543/motivation-behind-phantom-types)
+* [Fun With Phantom Type](http://www.cs.ox.ac.uk/ralf.hinze/publications/With.pdf)
+
+To Be Read:
 * [conjugation, inverse](https://news.ycombinator.com/item?id=3422654)
 * [lenses](https://stackoverflow.com/questions/5767129/lenses-fclabels-data-accessor-which-library-for-structure-access-and-mutatio)
 * [Profunctor](https://www.schoolofhaskell.com/school/to-infinity-and-beyond/pick-of-the-week/profunctors)
