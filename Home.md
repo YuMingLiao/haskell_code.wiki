@@ -1,54 +1,92 @@
 Basics:
 * [understanding_basic_haskell_error_messages](http://ics.p.lodz.pl/~stolarek/_media/pl:research:stolarek_understanding_basic_haskell_error_messages.pdf)
 * [Blow your mind](https://wiki.haskell.org/Blow_your_mind)
+
 * [Data modeling](https://101wiki.softlang.org/Concept:Data_modeling_in_Haskell)
 * [domain-modeling-in-haskell-combinators](http://debasishg.blogspot.com/2010/10/domain-modeling-in-haskell-combinators.html) (unread)
+
 * [Record](http://nikita-volkov.github.io/record/)
+
 * [Monoid](https://medium.com/@sjsyrek/five-minutes-to-monoid-fe6f364d0bba)
-* [Type Classes and Constraints](https://gist.github.com/Icelandjack/5afdaa32f41adf3204ef9025d9da2a70)
-* [Why Sum Types Matter in Haskell](https://medium.com/@willkurt/why-sum-types-matter-in-haskell-ba2c1ab4e372)
 * [Monoid](https://sovmedcare.github.io/2018/03/28/haskell-monoid/)
+
+* [Why Sum Types Matter in Haskell](https://medium.com/@willkurt/why-sum-types-matter-in-haskell-ba2c1ab4e372)
+
 * [Category Theory for Dummies](http://homepages.inf.ed.ac.uk/jcheney/presentations/ct4d1.pdf?)
+
 * [Generic Lens: Generically derive lenses and prisms for data types.](https://hackage.haskell.org/package/generic-lens-0.3.0.1)
 
-More:
+More Tutorials:
 * [Learn Haskell](https://github.com/bitemyapp/learnhaskell)
 * [WHAT I WISH I KNEW WHEN LEARNING HASKELL](http://dev.stephendiehl.com/hask/)
 * [Learning Haskell](https://wiki.haskell.org/Learning_Haskell)
 * [Haskell Wiki] (https://en.wikibooks.org/wiki/Haskell)
-
 * [Tutorials](https://wiki.haskell.org/Tutorials)
+* [Write_Yourself_a_Scheme_in_48_Hours](https://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours)
 
-*[Typerep-map](https://kowainik.github.io/posts/2018-07-11-typerep-map-step-by-step.html) (unread)
+Type Class:
+* [Type Classes and Constraints](https://gist.github.com/Icelandjack/5afdaa32f41adf3204ef9025d9da2a70)
+* [https://wiki.haskell.org/Typeclassopedia](https://wiki.haskell.org/Typeclassopedia)
+* [Counterexamples of Type Classes](https://blog.functorial.com/posts/2015-12-06-Counterexamples.html)
+
+Type Families:
+* [TypeFamily] (https://wiki.haskell.org/GHC/Type_families)
+* [FunWithTypeFamilies](https://wiki.haskell.org/Simonpj/Talk:FunWithTypeFuns)
+
+Polymorphic Recursion
+Rank-n types
+* [Rank-N Types](https://wiki.haskell.org/Rank-N_types)
+Existential types
+Functional dependencies
+GADTs/Phantom Types: Phantom types is another name of GADT.
+* [GADT](https://www.youtube.com/watch?v=6snteFntvjM)
+* [GADT for Dummies](https://wiki.haskell.org/GADTs_for_dummies)
+* [Phantom Type](https://stackoverflow.com/questions/28247543/motivation-behind-phantom-types)
+* [Fun With Phantom Type](http://www.cs.ox.ac.uk/ralf.hinze/publications/With.pdf)
+
+
 Intermediate Topics:
 * [Algebraic Data Types](http://learn.hfm.io/datatypes.html)
 * [More about Algebraic Data Types](http://learn.hfm.io/recursive_datatypes.html)
+
 * [Expressison Trees](http://learn.hfm.io/expressions.html)
-* [https://wiki.haskell.org/Typeclassopedia](https://wiki.haskell.org/Typeclassopedia)
+
+
 * [Parsing a simple imperative language](https://markkarpov.com/megaparsec/parsing-simple-imperative-language.html)
+
+Generics:
 * [Uniplate](https://wiki.haskell.org/Uniplate)
-* [Type Isomorphism](https://kseo.github.io/posts/2016-12-25-type-isomorphism.html)
-* [Zipper] (https://wiki.haskell.org/Zipper)
-* [Zipper Tree Examples](https://www.schoolofhaskell.com/user/davorak/code-snippets/zipper-tree-examples)
-* [Type-level Fix and generic folds](http://mainisusuallyafunction.blogspot.com/2010/12/type-level-fix-and-generic-folds.html)
-* [Type variables instead of concrete types](https://wiki.haskell.org/Type_variables_instead_of_concrete_types)  -- like "data XBase a = ... a, data X = XBase (), data Y = XBase Something"
+
 * [DeriveGenerics](https://wiki.haskell.org/GHC.Generics)
 
-* [What's in a fold](https://duplode.github.io/posts/whats-in-a-fold.html)
+Fix:
 * [Fix](http://hackage.haskell.org/package/data-fix-0.2.0/docs/Data-Fix.html)
+* [Type-level Fix and generic folds](http://mainisusuallyafunction.blogspot.com/2010/12/type-level-fix-and-generic-folds.html)
+
+* [Type Isomorphism](https://kseo.github.io/posts/2016-12-25-type-isomorphism.html)
+
+* [Zipper] (https://wiki.haskell.org/Zipper)
+* [Zipper Tree Examples](https://www.schoolofhaskell.com/user/davorak/code-snippets/zipper-tree-examples)
+* [Type variables instead of concrete types](https://wiki.haskell.org/Type_variables_instead_of_concrete_types)  -- like "data XBase a = ... a, data X = XBase (), data Y = XBase Something"
+
+
+
+
+
+Functor:
 * [COVARIANCE AND CONTRAVARIANCE](https://www.fpcomplete.com/blog/2016/11/covariance-contravariance)
 * [Common instances of Bifunctor] (http://www.riptutorial.com/haskell/example/25913/common-instances-of-bifunctor)
 * [I love profunctors. They're so easy.](https://www.schoolofhaskell.com/school/to-infinity-and-beyond/pick-of-the-
 Youtube:
+
+
 * [Haskell at Work](https://www.youtube.com/channel/UCUgxpaK7ySR-z6AXA5-uDuw)
 week/profunctors#covariant-functors)
-* [Dependent Types In Haskell](https://thestrangeloop.com/2017/dependent-types-in-haskell.html)
+
 
 Books:
 * [The Book of Types: Type-Level Programming in Haskell](http://reasonablypolymorphic.com/types.pdf)
 
-Tutorials:
-* [Write_Yourself_a_Scheme_in_48_Hours](https://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours)
 
 
 Advanced Topics:
@@ -57,13 +95,14 @@ Advanced Topics:
 * [Free Monad](http://www.haskellforall.com/2012/06/you-could-have-invented-free-monads.html)
 * [Equational Reasoning](http://www.haskellforall.com/2013/12/equational-reasoning.html)
 
+Fold:
+* [What's in a fold](https://duplode.github.io/posts/whats-in-a-fold.html)
 * [F-algebra](https://bartoszmilewski.com/2013/06/10/understanding-f-algebras/)
 * [Catamorphism](https://en.wikipedia.org/wiki/Catamorphism#Definition)
 * [Catamorphisms](https://wiki.haskell.org/Catamorphisms)
 
 * [Basic Type Level Programming in Haskell](http://www.parsonsmatt.org/2017/04/26/basic_type_level_programming_in_haskell.html)
-* [Invertible](http://hackage.haskell.org/package/invertible-0.2.0.5/docs/Data-Invertible-Function.html)
-* [Invertible](https://news.ycombinator.com/item?id=3422654)
+
 
 * [Free Monad](https://hackage.haskell.org/package/free)
 * [Higher Kinded Data](http://reasonablypolymorphic.com/blog/higher-kinded-data/)
@@ -75,22 +114,6 @@ Books:
 * [Haskell: the Craft of Functional Programming](http://www.haskellcraft.com/craft3e/Home.html)
 
 
-Idris:
-[Coding for Types: The Universe Patern in Idris](https://www.youtube.com/watch?v=AWeT_G04a0A)
-[Category Theory proofs in Idris](http://sitr.us/2014/05/05/category-theory-proofs-in-idris.html)
-Haven't Read Yet:
-* [TypeFamily] (https://wiki.haskell.org/GHC/Type_families)
-* [FunWithTypeFamilies](https://wiki.haskell.org/Simonpj/Talk:FunWithTypeFuns)
-* [Idris for Haskellers](https://github.com/idris-lang/Idris-dev/wiki/Idris-for-Haskellers)
-Extensions:
-[Rank-N Types](https://wiki.haskell.org/Rank-N_types)
-
-GADT:
-Phantom types is another name of GADT.
-* [GADT](https://www.youtube.com/watch?v=6snteFntvjM)
-* [GADT for Dummies](https://wiki.haskell.org/GADTs_for_dummies)
-* [Phantom Type](https://stackoverflow.com/questions/28247543/motivation-behind-phantom-types)
-* [Fun With Phantom Type](http://www.cs.ox.ac.uk/ralf.hinze/publications/With.pdf)
 
 To Be Read:
 * [conjugation, inverse](https://news.ycombinator.com/item?id=3422654)
@@ -102,7 +125,6 @@ To Be Read:
 * [Typing Haskell in Haskell](https://gist.github.com/chrisdone/0075a16b32bfd4f62b7b)
 * [Continuation Passing Style](http://deathbytape.com/articles/2015/05/24/part-1-continuation-passing-style.html)
 * [Djinn](Djinn, a theorem prover in Haskell, for Haskell.)
-* [Counterexamples of Type Classes](https://blog.functorial.com/posts/2015-12-06-Counterexamples.html)
 * [Combinatorics](https://wiki.haskell.org/Combinatorics)
 * [Liquid Haskell](https://ucsd-progsys.github.io/liquidhaskell-tutorial/)
 * [Refined Type](http://nikita-volkov.github.io/refined/)
@@ -113,18 +135,27 @@ To Be Read:
 * [Servant Intro](https://arow.info/blog/posts/2015-07-10-servant-intro.html)
 * [eve](https://github.com/ChrisPenner/eve#readme)
 * [Data Diverse](https://github.com/louispan/data-diverse)
-* [Haskell/Category_theory](https://en.wikibooks.org/wiki/Haskell/Category_theory)
+
 
 Packages that look fun
 * [first-class-patterns](http://hackage.haskell.org/package/first-class-patterns)
+* [Typerep-map](https://kowainik.github.io/posts/2018-07-11-typerep-map-step-by-step.html)
+* [Invertible](http://hackage.haskell.org/package/invertible-0.2.0.5/docs/Data-Invertible-Function.html)
+* [Invertible](https://news.ycombinator.com/item?id=3422654)
 
 Tricks
 * [extending-a-datatype-in-haskell](https://stackoverflow.com/questions/6889715/extending-a-datatype-in-haskell)
 
-Type Classes
-Type Families
-Polymorphic Recursion
-Rank-n types
-Existential types
-Functional dependencies
-GADTs/Phantom Types
+
+
+Cateogry Theory:
+* [Haskell/Category_theory](https://en.wikibooks.org/wiki/Haskell/Category_theory)
+
+Type Theory:
+
+Dependent Types:
+* [Dependent Types In Haskell](https://thestrangeloop.com/2017/dependent-types-in-haskell.html)
+Idris:
+* [Idris for Haskellers](https://github.com/idris-lang/Idris-dev/wiki/Idris-for-Haskellers)
+* [Coding for Types: The Universe Patern in Idris](https://www.youtube.com/watch?v=AWeT_G04a0A)
+* [Category Theory proofs in Idris](http://sitr.us/2014/05/05/category-theory-proofs-in-idris.html)
