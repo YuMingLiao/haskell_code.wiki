@@ -87,6 +87,7 @@ Extensions:
 
 To Be Read:
 * [GADT](https://www.youtube.com/watch?v=6snteFntvjM)
+* [GADT for Dummies](https://wiki.haskell.org/GADTs_for_dummies)
 * [conjugation, inverse](https://news.ycombinator.com/item?id=3422654)
 * [lenses](https://stackoverflow.com/questions/5767129/lenses-fclabels-data-accessor-which-library-for-structure-access-and-mutatio)
 * [Profunctor](https://www.schoolofhaskell.com/school/to-infinity-and-beyond/pick-of-the-week/profunctors)
