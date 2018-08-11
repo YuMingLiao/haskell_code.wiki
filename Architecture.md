@@ -1,0 +1,1 @@
+[Scalable Program Architectures] (http://www.haskellforall.com/2014/04/scalable-program-architectures.html)
