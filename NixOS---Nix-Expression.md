@@ -6,3 +6,4 @@
 * [nixpkgs-overriding-packages](https://nixos.org/nixos/nix-pills/nixpkgs-overriding-packages.html)
 * [haskell-devexp-in-nixos](http://www.kuznero.com/posts/nixos/haskell-devexp-in-nixos.html)
 * [quick-haskell-hacking-with-nix.](https://alpmestan.com/posts/2017-09-06-quick-haskell-hacking-with-nix.html)
+* [Missing dependencies/Override](https://github.com/NixOS/nixpkgs/issues/28248)
