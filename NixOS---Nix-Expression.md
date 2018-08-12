@@ -4,3 +4,4 @@
 * [Nix_Expression_Language](https://nixos.wiki/wiki/Nix_Expression_Language)
 * [stackage2nix](https://blog.typeable.io/posts/2017-08-24-stackage2nix.html)
 * [nixpkgs-overriding-packages](https://nixos.org/nixos/nix-pills/nixpkgs-overriding-packages.html)
+* [haskell-devexp-in-nixos](http://www.kuznero.com/posts/nixos/haskell-devexp-in-nixos.html)
