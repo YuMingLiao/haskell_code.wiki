@@ -162,3 +162,6 @@ Idris:
 * [Idris for Haskellers](https://github.com/idris-lang/Idris-dev/wiki/Idris-for-Haskellers)
 * [Coding for Types: The Universe Patern in Idris](https://www.youtube.com/watch?v=AWeT_G04a0A)
 * [Category Theory proofs in Idris](http://sitr.us/2014/05/05/category-theory-proofs-in-idris.html)
+
+Q monad:
+[Q monad](https://mail.haskell.org/pipermail/template-haskell/2006-January/000522.html)
