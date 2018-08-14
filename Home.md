@@ -46,6 +46,7 @@ GADTs/Phantom Types: Phantom types is another name of GADT.
 * [GADT for Dummies](https://wiki.haskell.org/GADTs_for_dummies)
 * [Phantom Type](https://stackoverflow.com/questions/28247543/motivation-behind-phantom-types)
 * [Fun With Phantom Type](http://www.cs.ox.ac.uk/ralf.hinze/publications/With.pdf)
+* [GADTs Video](https://apfelmus.nfshost.com/blog/2010/06/01-gadts-video.html)
 
 
 Intermediate Topics:
