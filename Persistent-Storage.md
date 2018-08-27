@@ -1,0 +1,1 @@
+[acid state](https://ocharles.org.uk/posts/2013-12-14-24-days-of-hackage-acid-state.html)
