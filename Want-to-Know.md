@@ -5,3 +5,4 @@ Something need to learn to use haskell for general purpose:
 * How to use IxSet?
 * How to use relational-record?
 
+* Associative List / Data.Map.Strict / List
