@@ -166,3 +166,6 @@ Idris:
 
 Q monad:
 [Q monad](https://mail.haskell.org/pipermail/template-haskell/2006-January/000522.html)
+
+Extential Types:
+[24 Days of GHC Extensions: Existential Quantification](https://ocharles.org.uk/guest-posts/2014-12-19-existential-quantification.html)
