@@ -8,3 +8,4 @@
 * [quick-haskell-hacking-with-nix.](https://alpmestan.com/posts/2017-09-06-quick-haskell-hacking-with-nix.html)
 * [Missing dependencies/Override](https://github.com/NixOS/nixpkgs/issues/28248)
 * [build-a-nix-derivation-against-a-specific-channel](https://www.johbo.com/2016/build-a-nix-derivation-against-a-specific-channel.html)
+* [nix expression tutorial](https://nixcloud.io/tour/)
