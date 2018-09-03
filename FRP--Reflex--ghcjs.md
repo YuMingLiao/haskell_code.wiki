@@ -12,7 +12,6 @@
 * [nix-stack-ghcjs-demo](https://github.com/anderspapitto/nix-stack-ghcjs-demo)
 * [Google Map](https://cloud.google.com/maps-platform/)
 * [Project Development](https://github.com/reflex-frp/reflex-platform/blob/develop/docs/project-development.md)
-
 * [any_ghcjs_tutorials_out_there](https://www.reddit.com/r/haskell/comments/497n59/any_ghcjs_tutorials_out_there/)
 
 *[Reflex](http://haskell.vacationlabs.com/en/latest/docs/reflex/getting-started.html)
@@ -28,3 +27,6 @@ Servant
 * [reflex-project-skeleton](https://github.com/ElvishJerricco/reflex-project-skeleton)
 
 * [Reflex-Dom: Slides](https://obsidian.systems/reflex-nyhug/#/step-1)
+
+Frontend/Form:
+[digestive-functors-for-snap-users](https://jaspervdj.be/posts/2012-04-03-digestive-functors-for-snap-users.html)
