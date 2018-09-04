@@ -31,4 +31,10 @@ Useful Functions:
 * A type is a set of **values**.
 * Every expression and function in Haskell has a type.
 * Functor is a **type class**.
+* In practice a functor is a type that can be mapped over (using function that apply inside).
 * Applicative is a **type class**.
+* Applicative functor which is a special case of Functor.
+* (Applicative functor can be applied by a function.)
+* Applicative compose, Monad don't.
+* Monad encapsulate side effects in Haskell. Monad can take actions.
+
