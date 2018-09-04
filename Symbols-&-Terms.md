@@ -18,6 +18,8 @@
 > A monoid is a semigroup that contains an identity element.
 
 > A semigroupoid is a Category without id.
+
+> A monad is a monoid in the category of endofunctors.
 ---
 > A bifunctor in the mathematical sense is a functor of two arguments; three arguments would make trifunctors...
 
