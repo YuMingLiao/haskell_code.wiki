@@ -25,3 +25,10 @@
 
 Useful Functions:
 [sortOn](http://hackage.haskell.org/package/base-4.11.1.0/docs/Data-List.html#v:sortOn)
+
+Monad is a **type class**.
+A type class is a set of **types**.
+A type is a set of **values**.
+Every expression and function in Haskell has a type.
+Functor is a **type class**.
+Applicative is a **type class**.
