@@ -2,3 +2,5 @@
 
 Things about groupBy:
 [TransformListComp](https://downloads.haskell.org/~ghc/7.4.1/docs/html/users_guide/syntax-extns.html#generalised-list-comprehensions)
+
+[servant-dsl-typelevel](https://haskell-servant.github.io/posts/2018-07-12-servant-dsl-typelevel.html)
