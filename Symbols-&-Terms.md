@@ -40,3 +40,4 @@ Useful Functions:
 * Applicative compose, Monad don't.
 * Monad encapsulate side effects in Haskell. Monad can take actions.
 
+* A single-parameter type class is a set of types. A multi-parameter type class is a relation between types.
