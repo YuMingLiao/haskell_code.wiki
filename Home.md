@@ -9,6 +9,7 @@ Basics:
 
 * [Monoid](https://medium.com/@sjsyrek/five-minutes-to-monoid-fe6f364d0bba)
 * [Monoid](https://sovmedcare.github.io/2018/03/28/haskell-monoid/)
+* [Monoids-tour](https://www.schoolofhaskell.com/user/mgsloan/monoids-tour)
 
 * [Why Sum Types Matter in Haskell](https://medium.com/@willkurt/why-sum-types-matter-in-haskell-ba2c1ab4e372)
 
