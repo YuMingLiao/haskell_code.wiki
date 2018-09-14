@@ -172,3 +172,7 @@ Extential Types:
 [24 Days of GHC Extensions: Existential Quantification](https://ocharles.org.uk/guest-posts/2014-12-19-existential-quantification.html)
 
 [Data.Relation](http://hackage.haskell.org/package/relation-0.2.1/docs/Data-Relation.html)
+
+VS Object-Oriented Programming
+[functional-programming-vs-oop](https://www.educba.com/functional-programming-vs-oop/)
+[Functional programming design patterns ](https://vimeo.com/113588389)
