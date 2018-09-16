@@ -176,3 +176,6 @@ Extential Types:
 VS Object-Oriented Programming
 [functional-programming-vs-oop](https://www.educba.com/functional-programming-vs-oop/)
 [Functional programming design patterns ](https://vimeo.com/113588389)
+
+Morphisms:
+* [Zygohistomorphic_prepromorphisms](https://wiki.haskell.org/Zygohistomorphic_prepromorphisms)
