@@ -155,7 +155,7 @@ Tricks
 
 Cateogry Theory:
 * [Haskell/Category_theory](https://en.wikibooks.org/wiki/Haskell/Category_theory)
-
+* [Epimorphism, isomorphism, Endomorphism, Automorphism](https://math.stackexchange.com/questions/1510769/difference-between-epimorphism-isomorphism-endomorphism-and-automorphism-linea)
 Type Theory:
 
 Dependent Types:
