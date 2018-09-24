@@ -13,7 +13,6 @@ Basics:
 
 * [Why Sum Types Matter in Haskell](https://medium.com/@willkurt/why-sum-types-matter-in-haskell-ba2c1ab4e372)
 
-* [Category Theory for Dummies](http://homepages.inf.ed.ac.uk/jcheney/presentations/ct4d1.pdf?)
 
 * [Generic Lens: Generically derive lenses and prisms for data types.](https://hackage.haskell.org/package/generic-lens-0.3.0.1)
 Monad:
@@ -154,8 +153,10 @@ Tricks
 
 
 Cateogry Theory:
+* [Category Theory for Dummies](http://homepages.inf.ed.ac.uk/jcheney/presentations/ct4d1.pdf?)
 * [Haskell/Category_theory](https://en.wikibooks.org/wiki/Haskell/Category_theory)
 * [Epimorphism, isomorphism, Endomorphism, Automorphism](https://math.stackexchange.com/questions/1510769/difference-between-epimorphism-isomorphism-endomorphism-and-automorphism-linea)
+
 Type Theory:
 
 Dependent Types:
