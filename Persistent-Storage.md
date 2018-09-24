@@ -3,3 +3,5 @@
 * [Safe modelling of relational data in Haskell](https://stackoverflow.com/questions/9234205/safe-modelling-of-relational-data-in-haskell)
 
 * [HMemDb](http://hackage.haskell.org/package/hmemdb-0.4.0.0/docs/Data-HMemDb.html)
+
+*[pragmatic-haskell-iii-beam-postgres-db](https://jappieklooster.nl/pragmatic-haskell-iii-beam-postgres-db.html)
