@@ -31,7 +31,7 @@ Type Class:
 * [Type Classes and Constraints](https://gist.github.com/Icelandjack/5afdaa32f41adf3204ef9025d9da2a70)
 * [https://wiki.haskell.org/Typeclassopedia](https://wiki.haskell.org/Typeclassopedia)
 * [Counterexamples of Type Classes](https://blog.functorial.com/posts/2015-12-06-Counterexamples.html)
-
+* [co-log: A good way to understand type class](https://kowainik.github.io/posts/2018-09-25-co-log)
 Type Families:
 * [TypeFamily] (https://wiki.haskell.org/GHC/Type_families)
 * [FunWithTypeFamilies](https://wiki.haskell.org/Simonpj/Talk:FunWithTypeFuns)
