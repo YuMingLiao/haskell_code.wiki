@@ -183,3 +183,5 @@ Morphisms:
 
 Reading:
 [type-inhabitants] (https://gist.github.com/pchiusano/444de1f222f1ceb09596)
+
+[Boxed vs Unboxed](https://mail.haskell.org/pipermail/haskell-cafe/2002-October/003433.html)
