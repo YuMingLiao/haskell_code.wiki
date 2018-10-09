@@ -180,3 +180,6 @@ VS Object-Oriented Programming
 
 Morphisms:
 * [Zygohistomorphic_prepromorphisms](https://wiki.haskell.org/Zygohistomorphic_prepromorphisms)
+
+Reading:
+[type-inhabitants] (https://gist.github.com/pchiusano/444de1f222f1ceb09596)
