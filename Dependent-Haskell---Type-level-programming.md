@@ -18,3 +18,6 @@ Papers:
 
 ---
 [Conduit](https://wiki.haskell.org/Conduit)
+
+---
+[TypeLits](http://ponies.io/posts/2014-07-30-typelits.html)
