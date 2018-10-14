@@ -21,3 +21,6 @@ Papers:
 
 ---
 [TypeLits](http://ponies.io/posts/2014-07-30-typelits.html)
+
+---
+[Constraint Kinds](https://kseo.github.io//posts/2017-01-13-constraint-kinds.html)
