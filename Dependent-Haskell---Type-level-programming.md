@@ -24,3 +24,6 @@ Papers:
 
 ---
 [Constraint Kinds](https://kseo.github.io//posts/2017-01-13-constraint-kinds.html)
+
+---
+[programming-in-the-haskell-type-system](https://intoverflow.wordpress.com/2007/09/14/programming-in-the-haskell-type-system/)
