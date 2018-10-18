@@ -6,3 +6,4 @@
 * [Fun with Records](https://qiita.com/kimagure/items/6a9764966edd6cef497d)
 
 [Shadowing record field names](https://mail.haskell.org/pipermail/haskell-cafe/2018-January/128384.html)
+[Haskell Records](http://web.cecs.pdx.edu/~ntc2/haskell-records/Records.html)
