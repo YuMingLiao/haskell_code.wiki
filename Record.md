@@ -4,3 +4,5 @@
 * [getting-multiple-results-from-map-with-lens](https://stackoverflow.com/questions/17144334/getting-multiple-results-from-map-with-lens)
 * [Playing With Records](https://cdsmith.wordpress.com/2009/10/03/playing-with-records/)
 * [Fun with Records](https://qiita.com/kimagure/items/6a9764966edd6cef497d)
+
+[Shadowing record field names](https://mail.haskell.org/pipermail/haskell-cafe/2018-January/128384.html)
