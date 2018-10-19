@@ -188,3 +188,6 @@ Reading:
 [Boxed vs Unboxed](https://mail.haskell.org/pipermail/haskell-cafe/2002-October/003433.html)
 
 [Sum Type](https://www.schoolofhaskell.com/school/to-infinity-and-beyond/pick-of-the-week/sum-types)
+
+Extension:
+[Explaining-Haskell-RankNTypes-for-all](http://sleepomeno.github.io/blog/2014/02/12/Explaining-Haskell-RankNTypes-for-all/)
