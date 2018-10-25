@@ -1,4 +1,6 @@
 Basics:
+* [Terminology](http://web.cecs.pdx.edu/~sheard/course/Cs163/Doc/Glossary.html)
+
 * [understanding_basic_haskell_error_messages](http://ics.p.lodz.pl/~stolarek/_media/pl:research:stolarek_understanding_basic_haskell_error_messages.pdf)
 * [Blow your mind](https://wiki.haskell.org/Blow_your_mind)
 
