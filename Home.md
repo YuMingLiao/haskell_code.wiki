@@ -32,6 +32,8 @@ Type Class:
 * [https://wiki.haskell.org/Typeclassopedia](https://wiki.haskell.org/Typeclassopedia)
 * [Counterexamples of Type Classes](https://blog.functorial.com/posts/2015-12-06-Counterexamples.html)
 * [co-log: A good way to understand type class](https://kowainik.github.io/posts/2018-09-25-co-log)
+* [comonad](https://www.slideshare.net/davidoverton/comonad)
+
 Type Families:
 * [TypeFamily] (https://wiki.haskell.org/GHC/Type_families)
 * [FunWithTypeFamilies](https://wiki.haskell.org/Simonpj/Talk:FunWithTypeFuns)
