@@ -45,3 +45,5 @@ Useful Functions:
 * A variable is bound if it's defined inside the given expression and free if it isn't. In the function \ x -> a + x, x is bound because it's defined inside the lambda and a is free because it isn't.
 
 * is the kind of types which have values.
+
+* Dependent types are types that are parameterized by values.
