@@ -27,3 +27,6 @@ Papers:
 
 ---
 [programming-in-the-haskell-type-system](https://intoverflow.wordpress.com/2007/09/14/programming-in-the-haskell-type-system/)
+
+---
+[haskells-kind-system-a-primer](https://diogocastro.com/blog/2018/10/17/haskells-kind-system-a-primer/)
