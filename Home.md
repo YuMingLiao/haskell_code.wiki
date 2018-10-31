@@ -67,6 +67,10 @@ Generics:
 * [Uniplate](https://wiki.haskell.org/Uniplate)
 
 * [DeriveGenerics](https://wiki.haskell.org/GHC.Generics)
+* [DerivingStrategies](https://ryanglscott.github.io/2017/04/12/improvements-to-deriving-in-ghc-82/)
+stock: ghc
+newtype: oldtype
+anyclass: generics
 
 Fix:
 * [Fix](http://hackage.haskell.org/package/data-fix-0.2.0/docs/Data-Fix.html)
