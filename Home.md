@@ -69,6 +69,7 @@ Generics:
 * [DeriveGenerics](https://wiki.haskell.org/GHC.Generics)
 * [DerivingStrategies](https://ryanglscott.github.io/2017/04/12/improvements-to-deriving-in-ghc-82/)
 * [Deriving Via](https://www.kosmikus.org/DerivingVia/deriving-via-paper.pdf)
+* [improvements-to-deriving-in-ghc-82](https://ryanglscott.github.io/2017/04/12/improvements-to-deriving-in-ghc-82/)
 stock: ghc
 newtype: oldtype
 anyclass: generics
