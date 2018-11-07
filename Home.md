@@ -200,4 +200,6 @@ Reading:
 [Sum Type](https://www.schoolofhaskell.com/school/to-infinity-and-beyond/pick-of-the-week/sum-types)
 
 Extension:
-[Explaining-Haskell-RankNTypes-for-all](http://sleepomeno.github.io/blog/2014/02/12/Explaining-Haskell-RankNTypes-for-all/)
+
+* [Explaining-Haskell-RankNTypes-for-all](http://sleepomeno.github.io/blog/2014/02/12/Explaining-Haskell-RankNTypes-for-all/)
+* [QuantifiedConstraints](https://ryanglscott.github.io/2018/02/11/how-to-derive-generic-for-some-gadts/)
