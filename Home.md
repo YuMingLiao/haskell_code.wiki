@@ -203,3 +203,6 @@ Extension:
 
 * [Explaining-Haskell-RankNTypes-for-all](http://sleepomeno.github.io/blog/2014/02/12/Explaining-Haskell-RankNTypes-for-all/)
 * [QuantifiedConstraints](https://ryanglscott.github.io/2018/02/11/how-to-derive-generic-for-some-gadts/)
+
+
+* [Type Role](https://ghc.haskell.org/trac/ghc/wiki/Roles#Roleannotations)
