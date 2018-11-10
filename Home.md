@@ -28,6 +28,7 @@ More Tutorials:
 * [Haskell Wiki] (https://en.wikibooks.org/wiki/Haskell)
 * [Tutorials](https://wiki.haskell.org/Tutorials)
 * [Write_Yourself_a_Scheme_in_48_Hours](https://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours)
+* [Write you a haskell](http://dev.stephendiehl.com/fun/)
 
 Type Class:
 * [Type Classes and Constraints](https://gist.github.com/Icelandjack/5afdaa32f41adf3204ef9025d9da2a70)
