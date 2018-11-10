@@ -110,6 +110,7 @@ Advanced Topics:
 * [Introductions to advanced Haskell topics](http://www.haskellforall.com/2014/03/introductions-to-advanced-haskell-topics.html)
 * [Free Monad](http://www.haskellforall.com/2012/06/you-could-have-invented-free-monads.html)
 * [Equational Reasoning](http://www.haskellforall.com/2013/12/equational-reasoning.html)
+* [Some Random Thoughts of an Advanced Haskeller](http://r6.ca/blog/20170616T114546Z.html)
 
 Fold:
 * [What's in a fold](https://duplode.github.io/posts/whats-in-a-fold.html)
