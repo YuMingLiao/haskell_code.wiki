@@ -109,6 +109,7 @@ Advanced Topics:
 * [Parser Combinators: Parsing for Haskell Beginners](https://two-wrongs.com/parser-combinators-parsing-for-haskell-beginners.html)
 * [Introductions to advanced Haskell topics](http://www.haskellforall.com/2014/03/introductions-to-advanced-haskell-topics.html)
 * [Free Monad](http://www.haskellforall.com/2012/06/you-could-have-invented-free-monads.html)
+* [what-are-free-monads](https://stackoverflow.com/questions/13352205/what-are-free-monads)
 * [Equational Reasoning](http://www.haskellforall.com/2013/12/equational-reasoning.html)
 * [Some Random Thoughts of an Advanced Haskeller](http://r6.ca/blog/20170616T114546Z.html)
 
