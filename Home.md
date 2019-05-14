@@ -113,6 +113,15 @@ Advanced Topics:
 * [Equational Reasoning](http://www.haskellforall.com/2013/12/equational-reasoning.html)
 * [Some Random Thoughts of an Advanced Haskeller](http://r6.ca/blog/20170616T114546Z.html)
 
+
+Type-Level Programming:
+* [Basic Type Level Programming in Haskell](https://www.parsonsmatt.org/2017/04/26/basic_type_level_programming_in_haskell.html)
+* [Programming in the Haskell Type System](https://intoverflow.wordpress.com/2007/09/14/programming-in-the-haskell-type-system/)
+* [type-level-sets](http://hackage.haskell.org/package/type-level-sets)
+* [type-level-functions-using-closed-type-families](https://kseo.github.io/posts/2017-01-16-type-level-functions-using-closed-type-families.html)
+* [Type_arithmetic](https://wiki.haskell.org/Type_arithmetic)
+
+
 Fold:
 * [What's in a fold](https://duplode.github.io/posts/whats-in-a-fold.html)
 * [F-algebra](https://bartoszmilewski.com/2013/06/10/understanding-f-algebras/)
