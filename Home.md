@@ -120,7 +120,8 @@ Type-Level Programming:
 * [type-level-sets](http://hackage.haskell.org/package/type-level-sets)
 * [type-level-functions-using-closed-type-families](https://kseo.github.io/posts/2017-01-16-type-level-functions-using-closed-type-families.html)
 * [Type_arithmetic](https://wiki.haskell.org/Type_arithmetic)
-
+* [little-typer](https://mitpress.mit.edu/books/little-typer)
+* [Type-Driven Development with Idris](https://www.manning.com/books/type-driven-development-with-idris)
 
 Fold:
 * [What's in a fold](https://duplode.github.io/posts/whats-in-a-fold.html)
